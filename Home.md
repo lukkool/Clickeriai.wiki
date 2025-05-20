@@ -101,6 +101,10 @@ Bet kuriuo žaidimo metu galite paspausti **ESC** klavišą ir atidaryti meniu, 
 * Išsaugoti ir uždaryti žaidimą
 * Atidaryti nustatymų meniu
 
+Nustatymuose galima keisti garsą ir rezoliuciją
+
+<img src="https://github.com/user-attachments/assets/95c88fc7-fdc3-49fa-9789-0e6ae3594265" width="600">
+
 
 ## Pagrindinės žaidimo taisyklės
 
