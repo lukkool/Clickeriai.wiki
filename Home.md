@@ -1,7 +1,6 @@
-# AI Clicker
-### Sveiki atvykę į žaidimo AI Clicker Wiki.
+## Sveiki atvykę į žaidimo AI Clicker Wiki.
 
-### Komandos Clickeriai nariai
+## Komandos Clickeriai nariai
 ***
 Žaidimą kūrė Kauno technologijos universiteto, Dirbtinio intelekto, IFD-3/1 grupės studentai:
 
@@ -10,11 +9,11 @@
 * Lukas Lisauskas
 * Armandas Slapšys
 
-### Projekto aprašymas
+## Projekto aprašymas
 ***
 AI Clicker - tai 2D spaudinėjimo tipo žaidimas, skirtas vienam žaidėjui. Žaidimo tikslas yra surinkti tiek taškų, kad būtų pasiektas "ascension". Žaidimas skirtas Windows operacinėms sistemoms.
 
-### Techninis aprašymas
+## Techninis aprašymas
 ***
 Žaidimas kurtas naudojant atvirojo kodo žaidimų kūrimo variklį „Godot“. Projekto valdymui bei komandos darbui naudota „Jira“, bedravimui „Discord“ platforma.
 
@@ -28,10 +27,10 @@ Pagrindinis projekto techninis reikalavimas - sukurti pilnai veikiantį 2D žaid
 
 Pilnas atliktų užduočių sąrašas yra čia ........
 
-### Architektūra
+## Architektūra
 ***
 
-### Testavimas
+## Testavimas
 ***
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
@@ -73,7 +72,7 @@ NR | Veiksmas | Hipotezė | Rezultatas
 </html>
 
 
-### Vartotojo dokumentacija
+## Vartotojo dokumentacija
 ***
 
 Atidarius žaidimą matomas pagrindinis meniu
@@ -100,7 +99,7 @@ Bet kuriuo žaidimo metu galite paspausti **ESC** klavišą ir atidaryti meniu, 
 * Atidaryti nustatymų meniu
 
 
-### Pagrindinės žaidimo taisyklės
+## Pagrindinės žaidimo taisyklės
 ***
 
 * Žaidėjas gali spaudinėti įvesties mazgo (Input node) mygtuką <img src="https://github.com/user-attachments/assets/e79e804b-c153-4cb8-9f1b-063a3b1241d7" width="50"> ir gauti taškų.
