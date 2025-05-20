@@ -42,34 +42,36 @@ xmlns="http://www.w3.org/TR/REC-html40">
 
 <meta name=ProgId content=Excel.Sheet>
 <meta name=Generator content="Microsoft Excel 15">
+
 </head>
 
 <body link="#467886" vlink="#96607D">
 
 
-NR | Veiksmas | Hipotezė | Rezultatas
+NR | Veiksmas | Norimas   rezultatas | Gautas   rezultatas
 -- | -- | -- | --
-1 | Paspaudžiame   mygtuką Start (Meniu langas) | Įkeliamas   žaidimo langas | Hipotezė   pasitvirtino
-2 | Paspaudžiame   mygtuką Continue (Meniu langas) | Įkeliamas   žaidimo langas su praeita išsaugota informacija | Hipotezė   pasitvirtino
-3 | Paspaudžiame   mygtuką Leaderboard (Meniu langas) | Įkeliamas   Leadearboard langas | Hipotezė   pasitvirtino
-4 | Paspaudžiame   mygtuką Settings (Meniu langas) | Įkeliamas   Settings langas | Hipotezė   pasitvirtino
-5 | Paspaudžiame   mygtuką Exit (Meniu langas) | Uždaromas   žaidimas | Hipotezė   pasitvirtino
-6 | Spaudžiamas   "Input node" (Žaidimo langas) | Paspaudus   signalas siunčiamas į tolimesnius mazgus (nodes) ir gautas taškų kiekis iš   "Output node" pridedamas prie balanso | Hipotezė   pasitvirtino
-7 | Spaudžiamas   mygtukas Upgrades (Žaidimo langas) | Paspaudus   atidaromas pagerinimų meniu | Hipotezė   pasitvirtino
-8 | Spaudžiamas   bet kuris mygtukas esantis Upgrades meniu (Žaidimo langas) | Paspaudus,   jei pakanka turimų taškų, yra nuperkamas pagerinimas, jeigu ne - niekas   neįvyksta | Hipotezė   pasitvirtino
-9 | Spaudžiamas   ESC mygtukas (Žaidimo langas) | Paspaudus   atidaromas ESC meniu | Hipotezė   pasitvirtino
-10 | Spaudžamas   ESC meniu mygtukas Save (Žaidimo langas) | Paspaudus   žaidimas yra išsaugomas | Hipotezė   pasitvirtino
-11 | Spaudžiamas   ESC meniu mygtukas Save & exit to main menu (Žaidimo langas) | Paspaudus   žaidimas yra išsaugomas ir išeinama į pagrindinį meniu | Hipotezė   pasitvirtino
-12 | Spaudžiamas   ESC meniu mygtukas Save & exit game (Žaidimo langas) | Paspaudus   žaidimas yra išsaugomas ir uždaromas | Hipotezė   pasitvirtino
-13 | Spaudžiamas   ESC meniu mygtukas Settings (Žaidimo langas) | Paspaudus   atidaromas nustatymų meniu | Hipotezė   pasitvirtino
-14 | Reguliuojamas   Master volume (Nustatymų langas) | Slankiklis   atitinkamai mažina arba didina žaidimo garsą | Hipotezė   pasitvirtino
-15 | Pasirenkama   rezoliucija Resolution (Nustatymų langas) | Pasirinkus   atitinkamai pasikeičia rezoliucija | Hipotezė   pasitvirtino
+1 | Paspaudžiame   mygtuką Start (Meniu langas) | Paspaudus mygtuką įkeliamas žaidimo langas | Įkeltas   žaidimo langas
+2 | Paspaudžiame   mygtuką Continue (Meniu langas) | Paspaudus   mygtuką įkeliamas žaidimo langas su praeita išsaugota informacija | Įkeltas   žaidimo langas su išsaugota informacija
+3 | Paspaudžiame   mygtuką Leaderboard (Meniu langas) | Paspaudus   mygtuką įkeliamas Leadearboard langas | Įkeltas   Leaderboard langas
+4 | Paspaudžiame   mygtuką Settings (Meniu langas) | Paspaudus   mygtuką įkeliamas Settings langas | Įkeltas   Settings langas
+5 | Paspaudžiame   mygtuką Exit (Meniu langas) | Paspaudus   mygtuką žaidimas uždaromas | Žaidimas   užsidarė
+6 | Spaudžiamas   "Input node" (Žaidimo langas) | Paspaudus   signalas siunčiamas į tolimesnius mazgus (nodes) ir gautas taškų kiekis iš   "Output node" pridedamas prie balanso | Po   paspaudimo signalas nusiųstas į kitus mazgus ir gale iš Output node pridėtas   prie balanso
+7 | Spaudžiamas   mygtukas Upgrades (Žaidimo langas) | Paspaudus   atidaromas pagerinimų meniu | Atidarytas   ir matomas pagerinimų meniu
+8 | Spaudžiamas   bet kuris mygtukas esantis Upgrades meniu (Žaidimo langas) | Paspaudus,   jei pakanka turimų taškų, yra nuperkamas pagerinimas, jeigu ne - niekas   neįvyksta | Pagerinimas   nuperkamas, jei turima pakankamai taškų
+9 | Spaudžiamas   ESC mygtukas (Žaidimo langas) | Paspaudus   atidaromas ESC meniu | Atidarytas   ir matomas ESC meniu
+10 | Spaudžamas   ESC meniu mygtukas Save (Žaidimo langas) | Paspaudus   žaidimas yra išsaugomas | Žaidimas   išsaugotas
+11 | Spaudžiamas   ESC meniu mygtukas Save & exit to main menu (Žaidimo langas) | Paspaudus   žaidimas yra išsaugomas ir išeinama į pagrindinį meniu | Žaidimas   išsaugotas ir išeita į pagrindinį meniu
+12 | Spaudžiamas   ESC meniu mygtukas Save & exit game (Žaidimo langas) | Paspaudus   žaidimas yra išsaugomas ir uždaromas | Žaidimas   išsaugotas ir uždarytas
+13 | Spaudžiamas   ESC meniu mygtukas Settings (Žaidimo langas) | Paspaudus   atidaromas nustatymų meniu | Atidarytas   ir matomas nustatymų meniu
+14 | Reguliuojamas   Master volume (Nustatymų langas) | Slankiklis   atitinkamai mažina arba didina žaidimo garsą | Garsas   keičias priklausomai nuo slankiklio padėties
+15 | Pasirenkama   rezoliucija Resolution (Nustatymų langas) | Pasirinkus   atitinkamai pasikeičia rezoliucija | Rezoliucija   pakeista į tokią, koks yra pasirinkimas
 
 
 
 </body>
 
 </html>
+
 
 
 ## Vartotojo dokumentacija
