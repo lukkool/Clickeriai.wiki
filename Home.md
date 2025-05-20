@@ -92,7 +92,7 @@ Paspaudus mygtuką **Start** arba **Continue** įkeliamas žaidimo langas
 
 <img src="https://github.com/user-attachments/assets/ec19d9f6-bed9-47ec-8bb4-93242b7f560b" width="600">
 
-Šiame lange galite žaisti žaidimą
+Šiame lange galite žaisti žaidimą - spaudinėti input node mygtuką, gauti taškų ir pirkti pagerinimus, kad greičiau rinktumėte taškus
 
 Bet kuriuo žaidimo metu galite paspausti **ESC** klavišą ir atidaryti meniu, kuriame galima:
 * Išsaugoti žaidimą
