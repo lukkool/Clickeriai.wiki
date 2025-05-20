@@ -1,4 +1,4 @@
-### Sveiki atvykę į žaidimo AI Clicker Wiki.
+### Sveiki atvykę į žaidimo AI Clicker Wiki
 
 ## Komandos Clickeriai nariai
 
@@ -25,7 +25,7 @@ Pagrindinis projekto techninis reikalavimas - sukurti pilnai veikiantį 2D žaid
 * Sukurti žaidime esančių elementų dizainai
 * .....
 
-Pilnas atliktų užduočių sąrašas yra čia ........
+Pilnas atliktų užduočių sąrašas yra [čia](https://github.com/lukkool/Clickeriai/wiki/Backlog)
 
 ## Architektūra
 
