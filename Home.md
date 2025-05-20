@@ -1,7 +1,7 @@
 ### Sveiki atvykę į žaidimo AI Clicker Wiki.
 
 ### Komandos Clickeriai nariai
-**
+***
 Žaidimą kūrė Kauno technologijos universiteto, Dirbtinio intelekto, IFD-3/1 grupės studentai:
 
 Rokas Barodicas
