@@ -23,7 +23,6 @@ Pagrindinis projekto techninis reikalavimas - sukurti pilnai veikiantį 2D žaid
 * Užprogramuota pagerinimų (upgrades) sistema
 * Sukurta žaidimo saugojimo ir užkrovimo sistema
 * Sukurti žaidime esančių elementų dizainai
-* .....
 
 Pilnas atliktų užduočių sąrašas yra [čia](https://github.com/lukkool/Clickeriai/wiki/Backlog)
 
