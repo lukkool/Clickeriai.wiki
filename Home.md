@@ -1,3 +1,4 @@
+# AI Clicker
 ### Sveiki atvykę į žaidimo AI Clicker Wiki.
 
 ### Komandos Clickeriai nariai
