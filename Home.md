@@ -42,10 +42,6 @@ xmlns="http://www.w3.org/TR/REC-html40">
 
 <meta name=ProgId content=Excel.Sheet>
 <meta name=Generator content="Microsoft Excel 15">
-<link id=Main-File rel=Main-File
-href="file:///C:/Users/luksi/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
-<link rel=File-List
-href="file:///C:/Users/luksi/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
 </head>
 
 <body link="#467886" vlink="#96607D">
@@ -66,8 +62,8 @@ NR | Veiksmas | Hipotezė | Rezultatas
 11 | Spaudžiamas   ESC meniu mygtukas Save & exit to main menu (Žaidimo langas) | Paspaudus   žaidimas yra išsaugomas ir išeinama į pagrindinį meniu | Hipotezė   pasitvirtino
 12 | Spaudžiamas   ESC meniu mygtukas Save & exit game (Žaidimo langas) | Paspaudus   žaidimas yra išsaugomas ir uždaromas | Hipotezė   pasitvirtino
 13 | Spaudžiamas   ESC meniu mygtukas Settings (Žaidimo langas) | Paspaudus   atidaromas nustatymų meniu | Hipotezė   pasitvirtino
-14 | Reguliuojamas   Master volume (Settings langas) | Slankiklis   atintinkamai mažina arba didina žaidimo garsą | Hipotezė   pasitvirtino
-15 | Pasirenkama   rezoliucija Resolution (Settings langas) | Pasirinkus   atitinkamai pasikeičia rezoliucija | Hipotezė   pasitvirtino
+14 | Reguliuojamas   Master volume (Nustatymų langas) | Slankiklis   atitinkamai mažina arba didina žaidimo garsą | Hipotezė   pasitvirtino
+15 | Pasirenkama   rezoliucija Resolution (Nustatymų langas) | Pasirinkus   atitinkamai pasikeičia rezoliucija | Hipotezė   pasitvirtino
 
 
 
