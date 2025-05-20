@@ -65,6 +65,7 @@ NR | Veiksmas | Norimas   rezultatas | Gautas   rezultatas
 13 | Spaudžiamas   ESC meniu mygtukas Settings (Žaidimo langas) | Paspaudus   atidaromas nustatymų meniu | Atidarytas   ir matomas nustatymų meniu
 14 | Reguliuojamas   Master volume (Nustatymų langas) | Slankiklis   atitinkamai mažina arba didina žaidimo garsą | Garsas   keičias priklausomai nuo slankiklio padėties
 15 | Pasirenkama   rezoliucija Resolution (Nustatymų langas) | Pasirinkus   atitinkamai pasikeičia rezoliucija | Rezoliucija   pakeista į tokią, koks yra pasirinkimas
+16 | Spaudžiamas Ascend mygtukas kai visi pagerinimai yra nupirkti (Žaidimo langas) | Kai visi pagerinimai yra nupirkti atsiranda mygtukas, kurį paspaudus žaidimas paleidžiamas iš naujo su papildomais bonus | Nusipirkus visus pagerinimus atsirado langas su Ascend mygtuku ir paspaudus žaidimas paleistas iš naujo su paspaudimo bonus
 
 
 
