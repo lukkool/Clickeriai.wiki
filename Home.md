@@ -109,6 +109,10 @@ Bet kuriuo žaidimo metu galite paspausti **ESC** klavišą ir atidaryti meniu, 
 * Žaidėjas gali spaudinėti įvesties mazgo (Input node) mygtuką <img src="https://github.com/user-attachments/assets/e79e804b-c153-4cb8-9f1b-063a3b1241d7" width="50"> ir gauti taškų.
 * Nustatytas tam tikras paspaudimų kiekis per laiko tarpą, kad būtų išvengta sukčiavimo
 * Pasiekus tam tikrą kiekį taškų galima nusipirkti pagerinimus iš upgrades <img src="https://github.com/user-attachments/assets/692ec8de-a132-40cb-9a14-833350cff3be" width="100"> esančios lentelės <img src="https://github.com/user-attachments/assets/624cf3e9-5d93-43d1-a81c-87794a1e5b4e" width="200"> kurie padeda rinkti taškus greičiau
+* Skirtingi pagerinimai pagerina skirtingus dalykus: prideda naujų mazgų (nodes), padidina gaunamą taškų kiekį už paspaudimą ir t.t.
+* Žaidimas automatiškai išsaugomas kas 10 sekundžių
+* Paspaudus ESC mygtuką atidaromas meniu <img src="https://github.com/user-attachments/assets/c97ffa71-8e6b-4a95-9b9a-985d893ffcad" width="200"> kuriame galima išsaugoti žaidimą, išeiti į pagrindinį meniu, uždaryti žaidimą ir atidaryti nustatymų langą.
+
 
 
 
