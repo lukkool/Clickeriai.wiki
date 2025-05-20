@@ -2,12 +2,13 @@
 
 ### Komandos Clickeriai nariai
 ***
+---
 Žaidimą kūrė Kauno technologijos universiteto, Dirbtinio intelekto, IFD-3/1 grupės studentai:
 
-Rokas Barodicas
-Justinas Konarskas
-Lukas Lisauskas
-Armandas Slapšys
+* Rokas Barodicas
+* Justinas Konarskas
+* Lukas Lisauskas
+* Armandas Slapšys
 
 ### Projekto aprašymas
 ***
